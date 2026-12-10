@@ -1,47 +1,157 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.primeaiconsultants.com/</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/manufacturing</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/manufacturing"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/manufacturing"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/manufacturing"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/manufacturing</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/manufacturing"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/manufacturing"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/manufacturing"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/manufacturing-industries</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/manufacturing-industries"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/manufacturing-industries"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/manufacturing-industries"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/manufacturing-industries</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/manufacturing-industries"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/manufacturing-industries"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/manufacturing-industries"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/law</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/law"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/law"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/law"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/law</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/law"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/law"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/law"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/local-businesses</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/local-businesses"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/local-businesses"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/local-businesses"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/local-businesses</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/local-businesses"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/local-businesses"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/local-businesses"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/privacy</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/privacy"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/privacy"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/privacy"/>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/privacy</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/privacy"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/privacy"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/privacy"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/terms</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/terms"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/terms"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/terms"/>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
+    <loc>https://www.primeaiconsultants.com/es/terms</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/terms"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/terms"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/terms"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://www.primeaiconsultants.com/blog</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog"/>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/blog</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/blog/what-an-ai-consultant-does-for-a-small-business</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/what-an-ai-consultant-does-for-a-small-business"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/what-an-ai-consultant-does-for-a-small-business"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/what-an-ai-consultant-does-for-a-small-business"/>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/blog/what-an-ai-consultant-does-for-a-small-business</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/what-an-ai-consultant-does-for-a-small-business"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/what-an-ai-consultant-does-for-a-small-business"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/what-an-ai-consultant-does-for-a-small-business"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.primeaiconsultants.com/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://www.primeaiconsultants.com/es/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/why-your-business-is-not-showing-up-on-google-or-chatgpt"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://www.primeaiconsultants.com/blog/operational-context</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/operational-context"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/operational-context"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/operational-context"/>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://www.primeaiconsultants.com/es/blog/operational-context</loc>
+      <xhtml:link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/operational-context"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/operational-context"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/operational-context"/>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
