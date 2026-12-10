@@ -155,6 +155,16 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       .post-card-link { font-weight: 700; }
       @media (max-width: 560px) { .bio-block { flex-direction: column; } }
     </style>
+
+<style>
+/* EN | ES language toggle (QA preview, branch nav-qa-2026-12-10) */
+.lang-toggle{display:inline-flex;align-items:center;border:1.5px solid #0A0F1E;border-radius:999px;overflow:hidden;font-family:"Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;line-height:1;flex:0 0 auto;background:transparent}
+.lang-toggle a{display:inline-flex;align-items:center;padding:8px 13px;min-height:0;color:rgba(10,15,30,.6);text-decoration:none;border-bottom:none}
+.lang-toggle a.lang-active{background:#1F6B62;color:#fff}
+.lang-toggle a:not(.lang-active):hover{color:#0A0F1E;background:rgba(10,15,30,.06)}
+.mobile-menu .lang-row,.gn-mobile-menu .lang-row{padding:14px 4px 4px}
+.mobile-menu .lang-row .lang-toggle a,.gn-mobile-menu .lang-row .lang-toggle a{display:inline-flex;min-height:0;font-size:.78rem;padding:8px 13px;border-bottom:none}
+</style>
 </head>
 <body class="page-route page-site page-interior">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -187,6 +197,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <li><a href="/blog" class="gn-active" aria-current="page">Blog</a></li>
           <li><a href="../index.html#contact">Contact</a></li>
         </ul>
+        <span class="lang-toggle" role="group" aria-label="Language / Idioma"><a href="/blog/" class="lang-active" aria-current="true" hreflang="en">EN</a><a href="/es/blog/" hreflang="es">ES</a></span>
         <button type="button" class="gn-toggle" id="gn-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="gn-mobile-menu">
           <span class="gn-bars" aria-hidden="true"></span>
         </button>
@@ -208,6 +219,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <li><a href="/blog" class="gn-active" aria-current="page">Blog</a></li>
         <li><a href="../index.html#contact">Contact</a></li>
         <li><a href="tel:+16617795568">Call 661-779-5568</a></li>
+      <li class="lang-row"><span class="lang-toggle" role="group" aria-label="Language / Idioma"><a href="/blog/" class="lang-active" aria-current="true" hreflang="en">EN</a><a href="/es/blog/" hreflang="es">ES</a></span></li>
       </ul>
     </nav>
 <main id="main" tabindex="-1">
