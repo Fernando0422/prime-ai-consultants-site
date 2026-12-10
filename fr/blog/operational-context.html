@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+  <!-- Vercel Web Analytics + Speed Insights -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+  <title>Qu'est-ce que le contexte opérationnel, et pourquoi l'IA en a-t-elle besoin avant un projet pilote ? | Prime AI Consultants</title>
+  <meta name="description" content="Le contexte opérationnel est le compte rendu écrit de la manière dont une usine fonctionne réellement : définitions, responsables des décisions et validation. L'IA en a besoin avant un projet pilote.">
+  <meta name="theme-color" content="#F3F2EE">
+  <link rel="canonical" href="https://www.primeaiconsultants.com/fr/blog/operational-context">
+  <meta property="og:title" content="Qu'est-ce que le contexte opérationnel, et pourquoi l'IA en a-t-elle besoin avant un projet pilote ? | Prime AI Consultants">
+  <meta property="og:description" content="Le contexte opérationnel est le compte rendu écrit de la manière dont une usine fonctionne réellement : définitions, responsables des décisions et validation. L'IA en a besoin avant un projet pilote.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.primeaiconsultants.com/blog/operational-context">
+  <meta property="og:image" content="https://www.primeaiconsultants.com/assets/operational-context-hero.jpg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Qu’est-ce que le contexte opérationnel, et pourquoi l’IA en a-t-elle besoin avant un pilote ?",
+      "description": "Le contexte opérationnel est le compte rendu écrit de la manière dont une usine fonctionne réellement : définitions, responsables des décisions et validation. L'IA en a besoin avant un projet pilote.",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Fernando Rojas",
+          "url": "https://www.fernandorojasstudio.com/",
+          "jobTitle": "Cofounder, Prime AI Consultants"
+        },
+        {
+          "@type": "Person",
+          "name": "Antonio Rojas",
+          "jobTitle": "Cofounder, Prime AI Consultants"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.primeaiconsultants.com/#organization",
+        "name": "Prime AI Consultants",
+        "url": "https://www.primeaiconsultants.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.primeaiconsultants.com/assets/prime-ai-logo-nav.svg"
+        }
+      },
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.primeaiconsultants.com/blog/operational-context"
+      },
+      "image": "https://www.primeaiconsultants.com/assets/operational-context-hero.jpg"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Avons-nous besoin d'un entrepôt de données avant de pouvoir faire cela ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Vous avez besoin de données comprises pour un périmètre donné, et non d'une nouvelle plateforme pour l'ensemble. La liste de contrôle peut être remplie avec les systèmes dont vous disposez déjà, et elle montre souvent qu'un entrepôt de données n'est pas le premier investissement à faire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devons-nous tout documenter d'abord ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Commencez par un système et une décision qui comptent ce trimestre. Un document complet pour un périmètre restreint vaut mieux qu'un document partiel pour l'usine entière."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qui doit consigner le contexte opérationnel par écrit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les personnes qui font le travail, avec l'accompagnement de Prime. Le service informatique est essentiel pour la connaissance des systèmes, mais les définitions que seul le service informatique rédige correspondent rarement à la manière dont l'atelier fonctionne réellement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps prennent les étapes Découvrir et Définir ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quelques jours à quelques semaines pour un domaine de décision, selon le nombre d'équipes et de systèmes concernés. Le travail consiste en entretiens, en suivi de cas réels à travers les systèmes et en accord sur les définitions, et non en un long projet de reporting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que se passe-t-il si nous sautons cette étape et passons directement à un projet pilote ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le projet pilote peut toujours produire des réponses, mais personne ne s'accordera sur leur justesse, car la définition et le validateur n'ont jamais été arrêtés. C'est là que la plupart des projets pilotes précoces perdent leur soutien."
+          }
+        }
+      ]
+    }
+    </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.min.css?v=mailto1">
+  <link rel="stylesheet" href="/assets/enhancements.min.css?v=heroctr2">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/logo/app-icon.svg">
+<style id="global-site-chrome">
+/* Global site chrome (2026-11-23 go-live unification; header/footer values aligned to the homepage 2026-11-23): one header and footer on every page.
+   Classes are gn- / gf- prefixed so they do not collide with per-page styles. Header values mirror the homepage
+   .site-nav / .nav-inner / .brand / .nav-links / .submenu / .nav-toggle / .mobile-menu rules exactly, with the
+   homepage variables resolved to literals (--color-nav #F1F1F1, --color-dark #0A0F1E, --color-teal-text #1F6B62,
+   --font-display "Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif, --radius-sm 6px, --radius-md 10px,
+   --shadow-md 0 4px 24px rgba(10,15,30,0.08), --color-text-body #4A4A5A). Footer values were already identical to
+   the homepage footer's effective gf rules and are unchanged. */
+[hidden]{display:none!important}
+.gn-nav{position:sticky;top:0;z-index:50;background:#F1F1F1;color:#0A0F1E;border-bottom:1px solid rgba(10,15,30,.08);font-family:"Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif}
+.gn-inner{max-width:1440px;margin:0 auto;min-height:88px;padding:12px clamp(16px,2.2vw,36px);display:flex;align-items:center;gap:clamp(10px,1.2vw,20px)}
+.gn-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#0A0F1E;flex:0 0 auto;min-width:0}
+.gn-brand-mark{width:46px;height:46px;flex:0 0 auto}
+.gn-brand-text{display:flex;flex-direction:column;line-height:1}
+.gn-brand-name{font-family:"Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;font-size:1.55rem;letter-spacing:-0.03em;color:#0A0F1E;white-space:nowrap}
+.gn-brand-sub{font-size:.58rem;font-weight:700;letter-spacing:.42em;color:#0A0F1E;margin-top:4px}
+.gn-links{display:none;align-items:center;justify-content:center;flex:1 1 auto;list-style:none;margin:0;padding:0}
+.gn-links>li{position:relative;display:inline-flex;align-items:center}
+.gn-links>li>a{display:inline-flex;align-items:center;min-height:42px;padding:0 clamp(8px,.85vw,14px);border-radius:999px;text-decoration:none;color:rgba(10,15,30,.72);font-size:.92rem;font-weight:500;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.gn-links>li>a:hover{color:#0A0F1E;background:rgba(10,15,30,.06)}
+.gn-links>li>a.gn-active{color:#1F6B62;background:rgba(59,168,154,.14);font-weight:700}
+.gn-links>li>a.gn-active:hover{color:#1F6B62;background:rgba(59,168,154,.14)}
+.gn-industries-control{gap:6px}
+.gn-chev{font-size:.7rem;line-height:1;transition:transform 200ms ease}
+.gn-item.gn-open .gn-chev{transform:rotate(180deg)}
+.gn-item::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:340px;max-width:calc(100vw - 32px);top:100%;height:24px;background:transparent}
+.gn-submenu{display:block;position:absolute;top:calc(100% - 2px);left:50%;transform:translateX(-50%);min-width:300px;max-width:calc(100vw - 32px);list-style:none;margin:0;padding:8px;background:#fff;border:1px solid rgba(10,15,30,.1);border-radius:10px;box-shadow:0 4px 24px rgba(10,15,30,.08);z-index:60;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 160ms ease,visibility 0s linear 200ms}
+.gn-submenu::before{content:"";position:absolute;top:-24px;left:0;right:0;height:24px;background:transparent}
+.gn-item.gn-open .gn-submenu,.gn-submenu:hover{opacity:1;visibility:visible;pointer-events:auto;transition:opacity 160ms ease,visibility 0s}
+@media (hover:hover) and (min-width:1180px){.gn-item:hover .gn-submenu,.gn-item:focus-within .gn-submenu{opacity:1;visibility:visible;pointer-events:auto;transition:opacity 160ms ease,visibility 0s}}
+.gn-item:hover>.gn-industries-control,.gn-item:focus-within>.gn-industries-control,.gn-item.gn-open>.gn-industries-control{color:#0A0F1E;background:rgba(10,15,30,.06)}
+.gn-item:hover>.gn-industries-control.gn-active,.gn-item:focus-within>.gn-industries-control.gn-active,.gn-item.gn-open>.gn-industries-control.gn-active{color:#1F6B62;background:rgba(59,168,154,.14)}
+.gn-submenu li a{display:flex;align-items:center;min-height:44px;width:100%;padding:9px 14px;border-radius:6px;text-decoration:none;color:rgba(10,15,30,.72);font-size:.96rem;font-weight:600;letter-spacing:0;text-transform:none;white-space:normal}
+.gn-submenu li a:hover{color:#0A0F1E;background:rgba(59,168,154,.1)}
+.gn-toggle{display:inline-flex;width:44px;height:44px;flex:0 0 auto;margin-left:auto;align-items:center;justify-content:center;color:#0A0F1E;background:none;border:none;border-radius:6px;cursor:pointer}
+.gn-toggle:hover{background:rgba(10,15,30,.06)}
+.gn-bars,.gn-bars::before,.gn-bars::after{display:block;width:22px;height:2px;background:currentColor;transition:transform 200ms ease,opacity 200ms ease}
+.gn-bars{position:relative}
+.gn-bars::before,.gn-bars::after{content:"";position:absolute;left:0}
+.gn-bars::before{top:-7px}
+.gn-bars::after{top:7px}
+.gn-nav.gn-nav-open .gn-bars{background:transparent}
+.gn-nav.gn-nav-open .gn-bars::before{top:0;transform:rotate(45deg)}
+.gn-nav.gn-nav-open .gn-bars::after{top:0;transform:rotate(-45deg)}
+.gn-mobile-menu{display:none;list-style:none;margin:0;padding:10px clamp(16px,2.2vw,36px) 20px;border-top:1px solid rgba(10,15,30,.08);background:#F1F1F1}
+.gn-nav.gn-nav-open .gn-mobile-menu{display:block}
+.gn-mobile-menu li a{display:flex;align-items:center;min-height:48px;padding:10px 4px;color:#0A0F1E;text-decoration:none;font-weight:600;font-size:1rem;border-bottom:1px solid rgba(10,15,30,.07)}
+.gn-mobile-menu li:last-child a{border-bottom:none}
+.gn-mobile-menu .gn-sub a{padding-left:22px;font-size:.95rem;font-weight:500;color:#4A4A5A}
+.gn-mobile-industries-row{display:flex;align-items:center}
+.gn-mobile-industries-row a{flex:1 1 auto}
+.gn-mobile-industries-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:48px;flex:0 0 auto;padding:0;color:#0A0F1E;background:none;border:none;border-bottom:1px solid rgba(10,15,30,.07);cursor:pointer}
+.gn-mobile-industries-toggle:hover{background:rgba(10,15,30,.06)}
+.gn-mobile-industries-toggle .gn-chev{font-size:.8rem;line-height:1;transition:transform 200ms ease;transform:rotate(180deg)}
+.gn-mobile-menu.gn-industries-collapsed .gn-mobile-industries-toggle .gn-chev{transform:rotate(0deg)}
+.gn-mobile-menu.gn-industries-collapsed .gn-sub{display:none}
+@media (min-width:1180px){.gn-links{display:flex}.gn-toggle{display:none}.gn-mobile-menu{display:none!important}}
+@media (max-width:560px){.gn-inner{min-height:72px}.gn-brand-mark{width:38px;height:38px}.gn-brand-name{font-size:1.25rem}.gn-brand-sub{font-size:.5rem}}
+.gf-footer{background:#0A0F1E;color:rgba(255,255,255,.78);border-top:1px solid rgba(255,255,255,.12);padding:44px 0 52px;font-family:"Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif}
+.gf-in{max-width:1240px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem);display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+.gf-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:#fff;margin-bottom:10px;min-width:0}
+.gf-brand-mark{width:38px;height:38px;flex-shrink:0}
+.gf-brand-text{display:flex;flex-direction:column;line-height:1.05}
+.gf-brand-name{font-size:1.3rem;font-weight:700;color:#fff;white-space:nowrap}
+.gf-brand-sub{font-size:.68rem;font-weight:600;letter-spacing:.32em;color:rgba(255,255,255,.75)}
+.gf-footer p,.gf-footer a{font-size:.92rem;color:rgba(255,255,255,.72)}
+.gf-footer a{text-decoration:none;overflow-wrap:anywhere}
+.gf-footer a:hover{color:#fff;text-decoration:underline}
+.gf-links{display:flex;flex-wrap:wrap;gap:8px 22px;max-width:560px}
+.gf-links a{padding:6px 0;display:inline-block;text-transform:uppercase;letter-spacing:.05em;font-size:.82rem;font-weight:600;min-height:36px}
+.gf-note{width:100%;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.88rem;color:rgba(255,255,255,.55);max-width:60rem}
+/* Standard form helpers shared by the law form (lf-) and note/sent lines on dark sections */
+.lf-form{background:#fff;color:#1A1A2E;border-radius:16px;padding:clamp(22px,4vw,34px);margin-top:34px;text-align:left;box-shadow:0 4px 24px rgba(10,15,30,.18)}
+.lf-form h3{margin:0 0 8px;font-size:1.25rem;color:#0A0F1E}
+.lf-form .lf-intro{margin:0 0 20px;color:#4A4A5A;font-size:.98rem}
+.lf-grid{display:grid;gap:16px}
+@media (min-width:760px){.lf-grid{grid-template-columns:1fr 1fr}}
+.lf-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.lf-field--full{grid-column:1/-1}
+.lf-field label{font-weight:600;font-size:.92rem;color:#1A1A2E}
+.lf-field input,.lf-field select,.lf-field textarea{width:100%;max-width:100%;min-height:48px;padding:12px 14px;background:#fff;border:1px solid #C9C9D4;border-radius:8px;color:#1A1A2E;font:inherit;font-size:1rem}
+.lf-field textarea{min-height:110px;resize:vertical}
+.lf-field input:focus,.lf-field select:focus,.lf-field textarea:focus{outline:2px solid #3BA89A;outline-offset:1px;border-color:#3BA89A}
+.lf-submit{margin-top:22px;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:13px 30px;border-radius:999px;border:1.5px solid #2F877C;background:#2F877C;color:#fff;font:inherit;font-weight:700;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;width:100%}
+.lf-note{margin-top:14px;font-size:.88rem;color:#4A4A5A;overflow-wrap:anywhere}
+.lf-sent{margin-top:14px;font-weight:700;font-size:.92rem;color:#1F6B62}
+.audit-form .form-note{margin-top:14px;font-size:.88rem;color:rgba(255,255,255,.65);overflow-wrap:anywhere}
+form :is(input,select,textarea,button){max-width:100%}
+
+      /* Balanced wrapping for centered intro and note text: no single hanging words */
+      .sec-head p, .diag-note, .diag-line, .overview-cta-line { text-wrap: balance; }
+    </style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){
+c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zjk8hedq6d");
+</script>
+<style>
+      /* Blog pages (2026-11-26): article and listing styles in the site palette.
+         Operational context post: wider reading column (56rem, about 896px) per Fernando's request. */
+      .byline { margin-top: 18px; font-size: 0.98rem; color: #4A4A5A; }
+      .byline a { font-weight: 600; }
+      .post-date { margin-top: 4px; font-size: 0.9rem; color: #4A4A5A; }
+      .post-meta { margin-top: 4px; font-size: 0.9rem; color: #4A4A5A; }
+      .blog-article { max-width: 56rem; }
+      .blog-article > p { color: #4A4A5A; margin: 0 0 1.15rem; }
+      .blog-article > h2 { font-size: 1.55rem; line-height: 1.3; margin: 2.4rem 0 0.85rem; }
+      .blog-article > h2:first-of-type { margin-top: 0.6rem; }
+      .blog-article sup { font-size: 0.72em; color: #1F6B62; }
+      .post-faq h3 { font-size: 1.12rem; line-height: 1.4; margin: 1.5rem 0 0.5rem; color: #0A0F1E; }
+      .post-faq p { color: #4A4A5A; margin: 0 0 1.15rem; }
+      .bio-block { display: flex; gap: 18px; align-items: flex-start; margin-top: 1.5rem; padding: clamp(20px, 3.5vw, 28px); background: #F7F7F4; border: 1px solid #E0E0E8; border-radius: 16px; }
+      .bio-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; }
+      .bio-name { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #0A0F1E; margin: 0 0 6px; }
+      .bio-text p { color: #4A4A5A; margin: 0; }
+      .article-figure { margin: 0 0 1.6rem; }
+      .article-figure img { width: 100%; height: auto; display: block; border-radius: 16px; }
+      .photo-credit { margin-top: 8px; font-size: 0.82rem; color: #4A4A5A; }
+      .direct-answer { background: #F7F7F4; border: 1px solid #E0E0E8; border-left: 4px solid #1F6B62; border-radius: 16px; padding: clamp(20px, 3.5vw, 28px); margin: 0 0 1.8rem; }
+      .direct-answer .da-label { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1F6B62; margin: 0 0 8px; }
+      .direct-answer p { color: #4A4A5A; margin: 0 0 1rem; }
+      .direct-answer p:last-child { margin-bottom: 0; }
+      .direct-answer .da-who { font-size: 0.95rem; }
+      .example-callout { background: #EFF6F4; border: 1px solid #CFE3DE; border-radius: 16px; padding: clamp(20px, 3.5vw, 28px); margin: 0 0 1.15rem; }
+      .example-callout h3 { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1F6B62; margin: 0 0 10px; }
+      .example-callout p { color: #4A4A5A; margin: 0; }
+      .pull-quote { margin: 2rem 0; padding: 0.4rem 0 0.4rem 1.4rem; border-left: 4px solid #3BA89A; font-size: 1.45rem; line-height: 1.4; font-style: italic; font-weight: 600; color: #1F6B62; }
+      .oc-steps { display: grid; gap: 16px; margin: 0 0 1.15rem; }
+      @media (min-width: 760px) { .oc-steps { grid-template-columns: 1fr 1fr; } }
+      .oc-step { background: #fff; border: 1px solid #E0E0E8; border-radius: 16px; padding: clamp(20px, 3.5vw, 26px); }
+      .oc-step .oc-step-num { font-family: "IBM Plex Mono", monospace; font-size: 0.9rem; font-weight: 500; color: #1F6B62; display: block; margin-bottom: 8px; }
+      .oc-step h3 { font-size: 1.15rem; margin: 0 0 8px; color: #0A0F1E; }
+      .oc-step p { color: #4A4A5A; margin: 0; }
+      .oc-checklist { list-style: none; counter-reset: oc-item; margin: 0 0 1.15rem; padding: 0; display: grid; gap: 12px; }
+      .oc-checklist li { counter-increment: oc-item; position: relative; background: #F7F7F4; border: 1px solid #E0E0E8; border-radius: 12px; padding: 16px 18px 16px 64px; color: #4A4A5A; }
+      .oc-checklist li::before { content: counter(oc-item, decimal-leading-zero); position: absolute; left: 18px; top: 16px; font-family: "IBM Plex Mono", monospace; font-weight: 500; color: #1F6B62; }
+      .oc-checklist strong { color: #0A0F1E; }
+      .refs { margin: 0 0 1.15rem; padding-left: 1.4rem; color: #4A4A5A; font-size: 0.95rem; }
+      .refs li { margin-bottom: 0.9rem; }
+      .refs-note { color: #4A4A5A; font-size: 0.95rem; margin: 0 0 1.15rem; }
+      .cta-diag { margin-top: 3rem; background: #0A0F1E; color: #fff; border-radius: 16px; padding: clamp(24px, 4vw, 36px); text-align: left; }
+      .cta-diag .cta-kicker { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3BA89A; margin: 0 0 10px; }
+      .cta-diag h2 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 10px; color: #fff; }
+      .cta-diag p { color: rgba(255,255,255,.82); margin: 0 0 1.2rem; }
+      .cta-diag-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 13px 30px; border-radius: 999px; border: 1.5px solid #2F877C; background: #2F877C; color: #fff; font-weight: 700; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.04em; text-decoration: none; }
+      .cta-diag-btn:hover { background: #1F6B62; border-color: #1F6B62; }
+      @media (max-width: 560px) { .bio-block { flex-direction: column; } }
+    </style>
+<link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/operational-context"><link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/operational-context"><link rel="alternate" hreflang="fr" href="https://www.primeaiconsultants.com/fr/blog/operational-context" /><link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/operational-context">
+<style>
+.lang-pill{display:inline-flex;align-items:center;border:1px solid #0A0F1E;border-radius:999px;overflow:hidden;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;line-height:1;vertical-align:middle}
+.lang-pill a,.lang-pill span{padding:6px 10px;color:#0A0F1E;text-decoration:none}
+.lang-pill .lp-on{background:#0A0F1E;color:#fff;font-weight:500}
+.lang-pill a:hover{background:#F3F2EE}
+.gn-inner .lang-pill{margin-left:14px}
+.nav-cta .lang-pill{margin-right:12px}
+.gn-mobile-menu .lang-pill,.mobile-menu .lang-pill{margin:10px 0}
+</style>
+</head>
+<body class="page-route page-site page-interior">
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+  <nav class="gn-nav" aria-label="Navigation principale" id="gn-nav">
+      <div class="gn-inner">
+        <a class="gn-brand" href="/fr/" aria-label="Accueil de Prime AI Consultants">
+          <svg class="gn-brand-mark" viewbox="0 0 100 100" aria-hidden="true" focusable="false">
+            <path d="M58.023 20.056 A31 31 0 0 1 79.944 58.023" fill="none" stroke="#0A0F1E" stroke-width="17"></path>
+            <path d="M71.920 71.920 A31 31 0 0 1 28.080 71.920" fill="none" stroke="#0A0F1E" stroke-width="17"></path>
+            <path d="M20.056 58.023 A31 31 0 0 1 41.977 20.056" fill="none" stroke="#0A0F1E" stroke-width="17"></path>
+            <circle cx="50" cy="50" r="11" fill="#1F6B62"></circle>
+          </svg>
+          <span class="gn-brand-text"><span class="gn-brand-name">Prime AI</span><span class="gn-brand-sub">CONSULTANTS</span></span>
+        </a>
+        <ul class="gn-links">
+          <li><a href="/fr/">Accueil</a></li>
+          <li><a href="/fr/#diagnostics">Diagnostics</a></li>
+          <li><a href="/fr/#methodology">Méthodologie</a></li>
+          <li class="gn-item" id="gn-industries-item">
+            <a href="/fr/#industries" class="gn-industries-control" id="gn-industries-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="gn-industries-submenu">Secteurs <span class="gn-chev" aria-hidden="true">▾</span></a>
+            <ul class="gn-submenu" id="gn-industries-submenu" aria-label="Secteurs">
+              <li><a href="/fr/#industries">Aperçu des secteurs</a></li>
+              <li><a href="/fr/manufacturing">Services pour les entreprises manufacturières</a></li>
+              <li><a href="/fr/law">Services pour les professionnels du droit</a></li>
+              <li><a href="/fr/local-businesses">Services pour les entreprises locales</a></li>
+              <li><a href="/fr/manufacturing-industries">Expérience dans l'industrie manufacturière</a></li>
+            </ul>
+          </li>
+          <li><a href="/fr/#about">À propos</a></li>
+          <li><a href="/fr/blog" class="gn-active" aria-current="page">Blog</a></li>
+          <li><a href="/fr/#contact">Contact</a></li>
+        </ul>
+        <span class="lang-pill" role="group" aria-label="Langue / Language / Idioma"><a href="../../blog/operational-context.html" hreflang="en" lang="en">EN</a><a href="../../es/blog/operational-context.html" hreflang="es" lang="es">ES</a><span class="lp-on" aria-current="true">FR</span></span><button type="button" class="gn-toggle" id="gn-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="gn-mobile-menu">
+          <span class="gn-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+      <ul class="gn-mobile-menu" id="gn-mobile-menu"><li><span class="lang-pill" role="group" aria-label="Langue / Language / Idioma"><a href="../../blog/operational-context.html" hreflang="en" lang="en">EN</a><a href="../../es/blog/operational-context.html" hreflang="es" lang="es">ES</a><span class="lp-on" aria-current="true">FR</span></span></li>
+        <li><a href="/fr/">Accueil</a></li>
+        <li><a href="/fr/#diagnostics">Diagnostics</a></li>
+        <li><a href="/fr/#methodology">Méthodologie</a></li>
+        <li class="gn-mobile-industries-row">
+          <a href="/fr/#industries" id="gn-mobile-industries-link">Secteurs</a>
+          <button type="button" class="gn-mobile-industries-toggle" id="gn-mobile-industries-toggle" aria-expanded="true" aria-controls="gn-mobile-menu" aria-label="Afficher ou masquer le sous-menu Secteurs"><span class="gn-chev" aria-hidden="true">▾</span></button>
+        </li>
+        <li class="gn-sub"><a href="/fr/#industries">Aperçu des secteurs</a></li>
+        <li class="gn-sub"><a href="/fr/manufacturing">Services pour les entreprises manufacturières</a></li>
+        <li class="gn-sub"><a href="/fr/law">Services pour les professionnels du droit</a></li>
+        <li class="gn-sub"><a href="/fr/local-businesses">Services pour les entreprises locales</a></li>
+        <li class="gn-sub"><a href="/fr/manufacturing-industries">Expérience dans l'industrie manufacturière</a></li>
+        <li><a href="/fr/#about">À propos</a></li>
+        <li><a href="/fr/blog" class="gn-active" aria-current="page">Blog</a></li>
+        <li><a href="/fr/#contact">Contact</a></li>
+        <li><a href="tel:+16617795568">Appeler le 661-779-5568</a></li>
+      </ul>
+    </nav>
+<main id="main" tabindex="-1">
+    <section class="page-hero page-hero--short">
+      <div class="container page-hero-inner">
+        <span class="eyebrow hero-eyebrow">Blog</span>
+        <h1 class="h-h1">Qu’est-ce que le contexte opérationnel, et pourquoi l’IA en a-t-elle besoin avant un pilote ?</h1>
+        <p class="byline">Par <a href="https://www.fernandorojasstudio.com/">Fernando Rojas</a> et Antonio Rojas, cofondateurs de Prime AI Consultants</p>
+        <p class="post-date">26 novembre 2026</p>
+        <p class="post-meta">Opérations générales de fabrication · 8 min de lecture</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container blog-article">
+        <figure class="article-figure">
+          <img src="/assets/operational-context-hero.jpg" alt="Machines industrielles à l'intérieur d'une usine de fabrication moderne" width="1600" height="1067">
+          <figcaption class="photo-credit">Photo d'Anna Shvets sur Pexels</figcaption>
+        </figure>
+
+        <div class="direct-answer">
+          <p class="da-label">Réponse directe</p>
+          <p>Le contexte opérationnel est le compte rendu écrit de la manière dont votre usine fonctionne réellement : comment un terme comme rebut ou rendement est défini, quel système détient une décision, qui valide la réponse et ce que l'atelier fait lorsque le plan change. L'IA a besoin de ce compte rendu avant un projet pilote, car sans lui, un modèle apprend vos rapports plutôt que votre exploitation et donne des réponses assurées, construites sur des définitions que vos propres équipes ne partagent pas.</p>
+          <p class="da-who">À qui cela s'adresse : vice-président des opérations, vice-président de la fabrication ou directeur technique d'un fabricant comptant d'une à cinq usines et envisageant un premier projet pilote d'IA portant sur les systèmes MES, ERP et d'atelier.</p>
+        </div>
+
+        <h2>Le problème tient en un seul mot</h2>
+        <p>Demandez à trois personnes du même atelier quel était le taux de rebut hier et vous pouvez obtenir trois réponses exactes qui ne concordent pas, car chacune compte quelque chose de légèrement différent tout en utilisant le même mot. Le désaccord tient rarement à de la négligence : c'est ce qui se produit lorsqu'une définition vit dans l'habitude plutôt que dans un compte rendu partagé que tout le monde peut désigner et contester.</p>
+        <p>Wang et Strong ont formulé il y a longtemps la version de ce point issue de la recherche : la qualité des données ne peut pas se juger sur la seule exactitude. L'adéquation à l'usage, notamment le fait que les données soient représentées de manière cohérente et en contexte, détermine si un décideur peut s'y fier.<sup>[1]</sup> Un chiffre peut être propre dans un système et rester inutilisable pour une décision si les personnes qui l'utilisent entendent des choses différentes par ce chiffre.</p>
+
+        <div class="example-callout">
+          <h3>Exemple illustratif : composite, et non un client nommé</h3>
+          <p>Prenez la ligne 4, une ligne de production chez un mouleur par injection comptant deux usines. L'équipe demande un modèle qui prédit le taux de rebut par équipe afin que les superviseurs puissent agir plus tôt. Sur le papier, les données semblent prêtes. Le rebut est enregistré à trois endroits : à la presse, lorsqu'une pièce est rejetée, à l'inspection, lorsqu'un lot est échantillonné, et en fin d'équipe, lorsque le superviseur clôt le comptage. Les injections de démarrage après un changement de moule sont parfois comptées comme rebut et parfois consignées séparément. Le matériau rebroyé qui retourne dans le processus est traité d'une manière le jour et d'une autre la nuit, et les retouches acceptées par la suite sont parfois retirées du total des rebuts et parfois laissées dedans. Rien de tout cela n'est caché. Tout le monde dans l'atelier connaît sa partie. Cela n'a jamais été mis par écrit au même endroit, de sorte qu'un modèle entraîné sur l'historique combiné apprend une moyenne de trois exploitations différentes et l'appelle un seul chiffre.</p>
+        </div>
+        <p>C'est le schéma que Prime AI Consultants observe le plus souvent : le projet pilote n'échoue pas parce que le modèle est faible, mais parce que l'activité qu'il soutient n'a jamais été décrite assez clairement pour soumettre quiconque, personne ou modèle, à la même définition.</p>
+
+        <figure class="article-figure">
+          <img src="/assets/operational-context-machine.jpg" alt="Machine industrielle avec tuyauterie rouge à l'intérieur d'une usine" width="1600" height="1067" loading="lazy">
+          <figcaption class="photo-credit">Photo de Magda Ehlers sur Pexels</figcaption>
+        </figure>
+
+        <h2>Les rapports ne sont pas l'exploitation</h2>
+        <p>La plupart des usines disposent déjà de plus de rapports qu'elles ne peuvent en utiliser, et une exportation nocturne peut différer de l'écran du MES sans que ni l'un ni l'autre soit défaillant. Le MES enregistre ce qui s'est passé dans l'atelier ; la finance enregistre ce qui peut être facturé, mis au rebut ou clôturé ; la feuille de calcul d'un superviseur contient souvent la logique des exceptions qui rend la journée gérable. Si vous traitez ces sources comme interchangeables, un projet pilote d'IA hérite du désaccord au lieu de le résoudre.</p>
+        <p>Christoph Gröger, architecte d'entreprise chargé de l'analyse de données chez Bosch, avance un point proche dans « There is no AI without data », son article de 2021 publié dans Communications of the ACM : l'IA industrielle dépend de données intégrées, contextualisées et comprises d'un système à l'autre, plutôt que simplement collectées.<sup>[2]</sup> La valeur ne réside pas dans le fait d'avoir davantage de données. Elle réside dans le fait de savoir à quoi les données se rapportent, d'où elles proviennent et quelle décision elles sont autorisées à gouverner.</p>
+        <p>Les sites de production élèvent les enjeux, car une définition du rendement ou du lot qui varie selon l'équipe ou l'étape peut se propager loin avant que quiconque s'en aperçoive, et le principe est le même dans les usines de fabrication discrète et dans les usines de procédés. Si la définition change, chaque réponse construite à partir d'elle change avec elle.</p>
+
+        <blockquote class="pull-quote">Si la définition change, chaque réponse construite à partir d'elle change avec elle.</blockquote>
+
+        <h2>Découvrir, puis définir</h2>
+        <p>Prime AI Consultants commence par deux étapes avant que toute construction soit évoquée. L'ordre compte, car vous ne pouvez pas définir ce que vous n'avez pas d'abord observé tel que cela se passe réellement.</p>
+        <div class="oc-steps">
+          <div class="oc-step">
+            <span class="oc-step-num">01</span>
+            <h3>Découvrir</h3>
+            <p>Travaillez avec les personnes qui font tourner l'atelier pour cartographier le comportement réel des systèmes aujourd'hui : où un chiffre est créé, où il change de mains et où se trouve la solution de contournement. L'objectif est une image fidèle, et non un schéma de processus idéal.</p>
+          </div>
+          <div class="oc-step">
+            <span class="oc-step-num">02</span>
+            <h3>Définir</h3>
+            <p>Consignez cette image par écrit, en langage clair, pour un système et une décision à la fois : la définition, le responsable, la source et l'exception. Pour un domaine de décision, cela représente quelques jours à quelques semaines de travail ciblé, et non un projet de documentation de plusieurs mois.</p>
+          </div>
+        </div>
+        <p>Ce n'est qu'une fois ce document établi qu'un projet pilote dispose d'une base stable à partir de laquelle apprendre et par rapport à laquelle être évalué. La gouvernance le maintient à jour à mesure que les outils, les produits et les personnes changent. L'activation est le moment où un modèle est enfin introduit, à l'intérieur de limites que les opérations comprennent déjà.</p>
+
+        <h2>La confiance se décide dans l'atelier</h2>
+        <p>Même un projet pilote techniquement solide peut perdre rapidement l'adhésion de l'atelier si les premières réponses visibles sont erronées d'une manière que les opérateurs reconnaissent immédiatement. Dietvorst, Simmons et Massey ont constaté que les personnes qui voient un algorithme commettre une erreur sont ensuite moins disposées à s'y fier, même lorsqu'il fonctionne bien en moyenne.<sup>[3]</sup> Ce résultat provient de tâches de prévision, et non de la production, il ne faut donc pas le surestimer. Mais il correspond à ce que décrivent les responsables d'usine : une fois que les superviseurs décident qu'une réponse n'est pas fiable, ils cessent de la vérifier, la contournent, et le projet pilote perd sa chance de s'améliorer.</p>
+        <p>Le contexte opérationnel protège contre cette perte précoce de confiance, car la validation peut être précise : un responsable désigné peut dire si une réponse est juste pour cette définition, sur cette ligne, dans ces conditions.</p>
+
+        <figure class="article-figure">
+          <img src="/assets/operational-context-control-panel.jpg" alt="Ouvrier d'usine actionnant une machine industrielle depuis son panneau de commande" width="1600" height="2400" loading="lazy">
+          <figcaption class="photo-credit">Photo d'Imtiaz Ahmed sur Pexels</figcaption>
+        </figure>
+
+        <h2>La liste de contrôle du contexte opérationnel</h2>
+        <p>Pour un système et une décision, consignez par écrit ces huit éléments avant qu'un projet pilote soit approuvé. Si l'un d'eux ne peut pas recevoir de réponse, ce manque constitue le premier travail à accomplir.</p>
+        <ol class="oc-checklist">
+          <li><strong>La décision.</strong> La seule décision que ce projet pilote soutiendra, formulée en une phrase qu'un superviseur reconnaîtrait.</li>
+          <li><strong>La définition.</strong> Ce que le terme clé signifie pour cette décision, en mots simples, y compris ce qui est compté et ce qui ne l'est pas.</li>
+          <li><strong>La source de vérité pour cette décision.</strong> Le système qui détient cette décision. Il n'existe pas de source de vérité unique pour une usine entière, seulement une source par décision.</li>
+          <li><strong>Les transmissions.</strong> Les endroits où l'information change de mains, de format ou de signification entre sa création et son utilisation.</li>
+          <li><strong>Les exceptions que l'atelier connaît déjà.</strong> Le démarrage, le changement de série, la reprise, le rebroyage et les autres cas qui ne suivent pas le parcours standard, écrits tels que l'atelier les décrit.</li>
+          <li><strong>Le responsable et le validateur.</strong> La personne qui détient la décision aujourd'hui, selon sa fonction, et celle qui validera les réponses de l'IA pour cette même décision.</li>
+          <li><strong>Les rapports qui divergent, et pourquoi.</strong> Les endroits où deux rapports donnent des chiffres différents pour la même période, et la règle de calendrier ou de définition qui explique l'écart.</li>
+          <li><strong>L'ensemble de validation et la règle de mise à jour.</strong> Un petit ensemble de cas passés avec des réponses convenues, servant de référence de test, ainsi que la personne qui met ce document à jour et la rapidité avec laquelle elle le fait lorsque l'atelier, le produit ou le système change.</li>
+        </ol>
+
+        <h2>Ce qu'il ne faut pas faire</h2>
+        <p>Ne commencez pas par l'achat d'une plateforme pour chercher ensuite, à rebours, un problème qu'elle pourrait résoudre.</p>
+        <p>N'essayez pas de documenter l'usine entière avant de commencer. Un système et une décision suffisent pour éprouver l'approche.</p>
+        <p>Ne gommez pas un désaccord entre systèmes en le moyennant. Expliquez-le, nommez la source qui gouverne chaque décision et gardez l'écart visible.</p>
+        <p>Ne laissez pas un fournisseur valider ses propres réponses pour votre exploitation. Un fournisseur peut tester un modèle ; seule votre exploitation peut valider une décision.</p>
+        <p>N'élargissez pas le projet pilote pour satisfaire toutes les parties prenantes à la fois. Un périmètre qui plaît à tout le monde dans la réunion est généralement trop large pour prouver quoi que ce soit dans l'atelier.</p>
+
+        <h2>Questions fréquentes</h2>
+        <div class="post-faq">
+          <h3>Avons-nous besoin d'un entrepôt de données avant de pouvoir faire cela ?</h3>
+          <p>Non. Vous avez besoin de données comprises pour un périmètre donné, et non d'une nouvelle plateforme pour l'ensemble. La liste de contrôle peut être remplie avec les systèmes dont vous disposez déjà, et elle montre souvent qu'un entrepôt de données n'est pas le premier investissement à faire.</p>
+          <h3>Devons-nous tout documenter d'abord ?</h3>
+          <p>Non. Commencez par un système et une décision qui comptent ce trimestre. Un document complet pour un périmètre restreint vaut mieux qu'un document partiel pour l'usine entière.</p>
+          <h3>Qui doit consigner le contexte opérationnel par écrit ?</h3>
+          <p>Les personnes qui font le travail, avec l'accompagnement de Prime. Le service informatique est essentiel pour la connaissance des systèmes, mais les définitions que seul le service informatique rédige correspondent rarement à la manière dont l'atelier fonctionne réellement.</p>
+          <h3>Combien de temps prennent les étapes Découvrir et Définir ?</h3>
+          <p>Quelques jours à quelques semaines pour un domaine de décision, selon le nombre d'équipes et de systèmes concernés. Le travail consiste en entretiens, en suivi de cas réels à travers les systèmes et en accord sur les définitions, et non en un long projet de reporting.</p>
+          <h3>Que se passe-t-il si nous sautons cette étape et passons directement à un projet pilote ?</h3>
+          <p>Le projet pilote peut toujours produire des réponses, mais personne ne s'accordera sur leur justesse, car la définition et le validateur n'ont jamais été arrêtés. C'est là que la plupart des projets pilotes précoces perdent leur soutien.</p>
+        </div>
+
+        <h2>Références</h2>
+        <p>Trois sources primaires, chacune rattachée à une affirmation de cet article. Les textes complets n'ont pas été utilisés au-delà des résumés et des notices des éditeurs, et chaque DOI a été vérifié auprès des registres de l'éditeur et de Crossref avant cette version.</p>
+        <ol class="refs">
+          <li>Wang, R. Y., &amp; Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. Journal of Management Information Systems, 12(4), 5–33. Étaye la distinction entre des données exactes dans un système et des données adaptées à une décision précise. <a href="https://doi.org/10.1080/07421222.1996.11518099">https://doi.org/10.1080/07421222.1996.11518099</a></li>
+          <li>Gröger, C. (2021). There is no AI without data. Communications of the ACM, 64(11), 98–108. Étaye le point selon lequel l'IA industrielle dépend de données intégrées et contextualisées. Il s'agit du point de vue d'un seul fabricant, et non d'une étude portant sur plusieurs entreprises. <a href="https://doi.org/10.1145/3448247">https://doi.org/10.1145/3448247</a></li>
+          <li>Dietvorst, B. J., Simmons, J. P., &amp; Massey, C. (2015). Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 144(1), 114–126. Étaye le point relatif à la confiance après une erreur visible précoce. Les études portaient sur des tâches de prévision, et non sur des projets pilotes de production. <a href="https://doi.org/10.1037/xge0000033">https://doi.org/10.1037/xge0000033</a></li>
+        </ol>
+        <p class="refs-note">Remarque : l'observation selon laquelle le MES et l'ERP divergent en raison de règles de calendrier, de rebut et de reprise est présentée comme une observation de terrain de Prime AI Consultants, et non comme une affirmation de recherche citée, car aucune source primaire adaptée à ce point précis n'a pu être vérifiée pour cette version.</p>
+
+        <h2>À propos des auteurs</h2>
+        <div class="bio-block">
+          <img class="bio-photo" src="/assets/founder-fernando.png" alt="Fernando Rojas, cofondateur de Prime AI Consultants" width="96" height="96">
+          <div class="bio-text">
+            <p class="bio-name">Fernando Rojas, cofondateur, Prime AI Consultants</p>
+            <p>Travaille sur la stratégie et les missions clients, en traduisant le fonctionnement réel d'une exploitation en un document sur lequel le travail d'IA peut être construit et évalué.</p>
+          </div>
+        </div>
+        <div class="bio-block">
+          <img class="bio-photo" src="/assets/founder-antonio.png" alt="Antonio Rojas, cofondateur de Prime AI Consultants" width="96" height="96">
+          <div class="bio-text">
+            <p class="bio-name">Antonio Rojas, cofondateur, Prime AI Consultants</p>
+            <p>Cadre informatique senior fort de plus de 30 ans d'expérience, qui stimule la croissance transfrontalière des entreprises (États-Unis et Mexique) grâce à des mises en œuvre d'ERP, de CRM et de MES à l'échelle de l'entreprise (SAP, Oracle, Infor, Salesforce). Dirigeant confirmé dans la modernisation d'environnements anciens par l'intégration de l'IA et l'automatisation des processus de bout en bout, afin de maximiser la productivité des équipes et l'efficacité opérationnelle.</p>
+          </div>
+        </div>
+
+        <div class="cta-diag">
+          <p class="cta-kicker">Prime Diagnostics</p>
+          <h2>Vous ne savez pas où en est votre exploitation ?</h2>
+          <p>Commencez par Prime Diagnostics. Nous cartographions ce que disent vos systèmes, ce que sait votre atelier et les points où ils divergent, avant que toute construction soit proposée.</p>
+          <p style="margin:0"><a class="cta-diag-btn" href="/fr/#diagnostics">En savoir plus sur Prime Diagnostics</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="gf-footer">
+      <div class="gf-in">
+        <div class="gf-brand-block">
+          <a class="gf-brand" href="/fr/" aria-label="Accueil de Prime AI Consultants">
+            <svg class="gf-brand-mark" viewbox="0 0 100 100" aria-hidden="true" focusable="false">
+              <path d="M58.023 20.056 A31 31 0 0 1 79.944 58.023" fill="none" stroke="#FFFFFF" stroke-width="17"></path>
+              <path d="M71.920 71.920 A31 31 0 0 1 28.080 71.920" fill="none" stroke="#FFFFFF" stroke-width="17"></path>
+              <path d="M20.056 58.023 A31 31 0 0 1 41.977 20.056" fill="none" stroke="#FFFFFF" stroke-width="17"></path>
+              <circle cx="50" cy="50" r="11" fill="#3BA89A"></circle>
+            </svg>
+            <span class="gf-brand-text"><span class="gf-brand-name">Prime AI</span><span class="gf-brand-sub">CONSULTANTS</span></span>
+          </a>
+          <p>Prime AI Consultants · Santa Clarita, California</p>
+          <p><a href="mailto:Fernando@primeaiconsultants.com">Fernando@primeaiconsultants.com</a> · <a href="tel:+16617795568">661-779-5568</a></p>
+        </div>
+        <nav class="gf-links" aria-label="Pages de Prime AI Consultants">
+          <a href="/fr/">Accueil</a>
+          <a href="/fr/#diagnostics">Diagnostics</a>
+          <a href="/fr/#methodology">Méthodologie</a>
+          <a href="/fr/#industries">Aperçu des secteurs</a>
+          <a href="/fr/manufacturing">Services pour les entreprises manufacturières</a>
+          <a href="/fr/law">Services pour les professionnels du droit</a>
+          <a href="/fr/local-businesses">Services pour les entreprises locales</a>
+          <a href="/fr/manufacturing-industries">Expérience dans l'industrie manufacturière</a>
+          <a href="/fr/#about">À propos</a>
+          <a href="/fr/blog">Blog</a>
+          <a href="/fr/#contact">Contact</a>
+          <a href="/fr/privacy">Confidentialité</a>
+          <a href="/fr/terms">Conditions</a>
+        </nav>
+        <p class="gf-note">© 2026 Prime AI Consultants LLC. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+  <script src="/assets/site.min.js?v=mailto2" defer></script>
+<script id="global-site-chrome-js">
+/* Global site chrome (2026-11-23): mobile menu, Industries dropdown, Other write-in toggle, standard form handler. */
+(function () {
+  var nav = document.getElementById("gn-nav");
+  var toggle = document.getElementById("gn-toggle");
+  if (nav && toggle) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("gn-nav-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+    nav.querySelectorAll(".gn-mobile-menu a, .gn-links a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        nav.classList.remove("gn-nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open menu");
+      });
+    });
+  }
+  var indItem = document.getElementById("gn-industries-item");
+  var indToggle = document.getElementById("gn-industries-toggle");
+  if (indItem && indToggle) {
+    var closeInd = function () {
+      indItem.classList.remove("gn-open");
+      indToggle.setAttribute("aria-expanded", "false");
+    };
+    indToggle.addEventListener("click", function (event) {
+      if (!indItem.classList.contains("gn-open")) {
+        event.preventDefault();
+        event.stopPropagation();
+        indItem.classList.add("gn-open");
+        indToggle.setAttribute("aria-expanded", "true");
+      } else {
+        closeInd();
+      }
+    });
+    indItem.addEventListener("mouseenter", function () { indToggle.setAttribute("aria-expanded", "true"); });
+    indItem.addEventListener("mouseleave", function () {
+      indToggle.setAttribute("aria-expanded", indItem.classList.contains("gn-open") ? "true" : "false");
+    });
+    indItem.querySelectorAll(".gn-submenu a").forEach(function (link) { link.addEventListener("click", closeInd); });
+    document.addEventListener("click", function (event) { if (!indItem.contains(event.target)) { closeInd(); } });
+    document.addEventListener("keydown", function (event) { if (event.key === "Escape") { closeInd(); } });
+  }
+  var mobileMenu = document.getElementById("gn-mobile-menu");
+  var mobileIndToggle = document.getElementById("gn-mobile-industries-toggle");
+  if (mobileMenu && mobileIndToggle) {
+    mobileIndToggle.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var collapsed = mobileMenu.classList.toggle("gn-industries-collapsed");
+      mobileIndToggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    });
+  }
+  /* Industry "Other" write-in: one delegated toggle for every form on the page. */
+  document.addEventListener("change", function (event) {
+    var sel = event.target;
+    if (!sel || sel.tagName !== "SELECT" || !sel.form) { return; }
+    var wrap = sel.form.querySelector("[data-other-wrap]");
+    if (!wrap) { return; }
+    var isOther = sel.value === "Other";
+    wrap.hidden = !isOther;
+    wrap.style.display = isOther ? "" : "none";
+    wrap.classList.toggle("show", isOther);
+    if (isOther) {
+      var field = wrap.querySelector("input, textarea");
+      if (field) { field.focus(); }
+    }
+  });
+  /* Standard form pattern for forms marked data-gform: submits to Formspree. */
+  document.querySelectorAll("form[data-gform]").forEach(function (form) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var fd = new FormData(form);
+      var emailField = form.querySelector('[name="email"]');
+      if (emailField) { fd.set("_replyto", emailField.value.trim()); }
+      var indField = form.querySelector('[name="industry"]');
+      var otherField = form.querySelector('[name="industry_other"]');
+      if (indField && otherField && indField.value === "Other" && otherField.value.trim()) { fd.set("industry", otherField.value.trim()); }
+      if (otherField) { fd.delete("industry_other"); }
+      var btn = form.querySelector('[type="submit"]');
+      if (btn) { btn.disabled = true; }
+      var showSent = function (ok) {
+        var sent = form.querySelector("[data-gform-sent]");
+        if (!sent) { return; }
+        sent.textContent = ok ? "Merci, votre message est en route. Nous répondrons à l'adresse électronique que vous nous avez indiquée." : "Something went wrong sending that. Please email Fernando@primeaiconsultants.com or call 661-779-5568.";
+        sent.hidden = false;
+        sent.setAttribute("tabindex", "-1");
+        window.setTimeout(function () { sent.scrollIntoView({ behavior: "smooth", block: "nearest" }); sent.focus({ preventScroll: true }); }, 50);
+      };
+      fetch(form.action, { method: "POST", body: fd, headers: { "Accept": "application/json" } })
+        .then(function (r) { if (!r.ok) { throw new Error("send failed"); } showSent(true); form.reset(); })
+        .catch(function () { showSent(false); })
+        .then(function () { if (btn) { btn.disabled = false; } });
+    });
+  });
+})();
+</script>
+</body>
+</html>
