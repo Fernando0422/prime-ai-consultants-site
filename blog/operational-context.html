@@ -268,13 +268,23 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     </style>
 <link rel="alternate" hreflang="en" href="https://www.primeaiconsultants.com/blog/operational-context" /><link rel="alternate" hreflang="es" href="https://www.primeaiconsultants.com/es/blog/operational-context" /><link rel="alternate" hreflang="x-default" href="https://www.primeaiconsultants.com/blog/operational-context" />
 <style>
-.lang-pill{display:inline-flex;align-items:center;border:1px solid #0A0F1E;border-radius:999px;overflow:hidden;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;line-height:1;vertical-align:middle}
-.lang-pill a,.lang-pill span{padding:6px 10px;color:#0A0F1E;text-decoration:none}
-.lang-pill .lp-on{background:#0A0F1E;color:#fff;font-weight:500}
-.lang-pill a:hover{background:#F3F2EE}
-.gn-inner .lang-pill{margin-left:14px}
-.nav-cta .lang-pill{margin-right:12px}
-.gn-mobile-menu .lang-pill,.mobile-menu .lang-pill{margin:10px 0}
+.lang-dd{position:relative;display:inline-block;font-family:"Plus Jakarta Sans","Helvetica Neue",Helvetica,Arial,sans-serif;vertical-align:middle}
+.lang-dd-btn{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:8px 14px;background:transparent;border:1px solid #0A0F1E;border-radius:999px;color:#0A0F1E;font-family:inherit;font-size:.82rem;font-weight:600;letter-spacing:.04em;line-height:1;cursor:pointer}
+.lang-dd-btn:hover{background:rgba(59,168,154,.12)}
+.lang-chev{font-size:.68rem;line-height:1;transition:transform 200ms ease}
+.lang-dd.is-open .lang-chev{transform:rotate(180deg)}
+.lang-dd-menu{display:block;position:absolute;top:calc(100% + 8px);right:0;min-width:196px;margin:0;padding:6px;background:#fff;border:1px solid rgba(10,15,30,.1);border-radius:10px;box-shadow:0 4px 24px rgba(10,15,30,.08);z-index:70;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 160ms ease,visibility 0s linear 200ms}
+.lang-dd.is-open .lang-dd-menu{opacity:1;visibility:visible;pointer-events:auto;transition:opacity 160ms ease,visibility 0s}
+@media (hover:hover) and (min-width:1180px){.lang-dd:hover .lang-dd-menu,.lang-dd:focus-within .lang-dd-menu{opacity:1;visibility:visible;pointer-events:auto;transition:opacity 160ms ease,visibility 0s}.lang-dd:hover .lang-chev,.lang-dd:focus-within .lang-chev{transform:rotate(180deg)}}
+.lang-dd-item{display:flex;align-items:center;gap:8px;min-height:42px;padding:10px 14px;border-radius:6px;line-height:1.3;color:rgba(10,15,30,.78);text-decoration:none;font-size:.95rem;font-weight:600;white-space:nowrap}
+.lang-dd-item:hover{background:rgba(59,168,154,.1)}
+.lang-dd-item.is-current{color:#1F6B62}
+.lang-dd-check{display:inline-block;width:1em;text-align:center;color:#1F6B62;font-weight:700;flex:0 0 auto}
+.gn-inner .lang-dd{margin-left:14px}
+.nav-cta .lang-dd{margin-right:12px}
+.gn-mobile-menu .lang-dd,.mobile-menu .lang-dd{display:block;margin:10px 0}
+.gn-mobile-menu .lang-dd-menu,.mobile-menu .lang-dd-menu{position:static;min-width:0;box-shadow:none;border:none;background:transparent;padding:4px 0 2px 10px;opacity:1;visibility:visible;pointer-events:none;display:none;transition:none}
+.gn-mobile-menu .lang-dd.is-open .lang-dd-menu,.mobile-menu .lang-dd.is-open .lang-dd-menu{display:block;pointer-events:auto}
 </style>
 </head>
 <body class="page-route page-site page-interior">
@@ -308,11 +318,11 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           <li><a href="/blog" class="gn-active" aria-current="page">Blog</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
-        <span class="lang-pill" role="group" aria-label="Language / Idioma"><span class="lp-on" aria-current="true">EN</span><a href="../../es/blog/operational-context.html" hreflang="es" lang="es">ES</a></span><button type="button" class="gn-toggle" id="gn-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="gn-mobile-menu">
+        <span class="lang-dd" data-lang-dd role="group" aria-label="Language / Idioma"><button type="button" class="lang-dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="lang-dd-menu-1">English <span class="lang-chev" aria-hidden="true">&#9662;</span></button><span class="lang-dd-menu" id="lang-dd-menu-1" role="menu"><a class="lang-dd-item is-current" href="operational-context.html" hreflang="en" lang="en" role="menuitem" aria-current="true"><span class="lang-dd-check" aria-hidden="true">&#10003;</span>English</a><a class="lang-dd-item" href="../es/blog/operational-context.html" hreflang="es" lang="es" role="menuitem"><span class="lang-dd-check" aria-hidden="true"></span>Español</a></span></span><button type="button" class="gn-toggle" id="gn-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="gn-mobile-menu">
           <span class="gn-bars" aria-hidden="true"></span>
         </button>
       </div>
-      <ul class="gn-mobile-menu" id="gn-mobile-menu"><li><span class="lang-pill" role="group" aria-label="Language / Idioma"><span class="lp-on" aria-current="true">EN</span><a href="../../es/blog/operational-context.html" hreflang="es" lang="es">ES</a></span></li>
+      <ul class="gn-mobile-menu" id="gn-mobile-menu"><li><span class="lang-dd" data-lang-dd role="group" aria-label="Language / Idioma"><button type="button" class="lang-dd-btn" aria-expanded="false" aria-haspopup="true" aria-controls="lang-dd-menu-2">English <span class="lang-chev" aria-hidden="true">&#9662;</span></button><span class="lang-dd-menu" id="lang-dd-menu-2" role="menu"><a class="lang-dd-item is-current" href="operational-context.html" hreflang="en" lang="en" role="menuitem" aria-current="true"><span class="lang-dd-check" aria-hidden="true">&#10003;</span>English</a><a class="lang-dd-item" href="../es/blog/operational-context.html" hreflang="es" lang="es" role="menuitem"><span class="lang-dd-check" aria-hidden="true"></span>Español</a></span></span></li>
         <li><a href="/">Home</a></li>
         <li><a href="/#diagnostics">Diagnostics</a></li>
         <li><a href="/#methodology">Methodology</a></li>
@@ -601,6 +611,37 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         .catch(function () { showSent(false); })
         .then(function () { if (btn) { btn.disabled = false; } });
     });
+  });
+})();
+</script>
+<script id="lang-dd-js">
+/* Language dropdown (2026-12-10): click to open, outside click and Escape close. Mirrors the Industries dropdown pattern. */
+(function () {
+  var dds = Array.prototype.slice.call(document.querySelectorAll("[data-lang-dd]"));
+  if (!dds.length) return;
+  function closeAll(except) {
+    dds.forEach(function (dd) {
+      if (dd !== except) {
+        dd.classList.remove("is-open");
+        var b = dd.querySelector(".lang-dd-btn");
+        if (b) b.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+  dds.forEach(function (dd) {
+    var btn = dd.querySelector(".lang-dd-btn");
+    if (!btn) return;
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = dd.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) closeAll(dd);
+    });
+    dd.addEventListener("click", function (e) { e.stopPropagation(); });
+  });
+  document.addEventListener("click", function () { closeAll(null); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" || e.keyCode === 27) closeAll(null);
   });
 })();
 </script>
